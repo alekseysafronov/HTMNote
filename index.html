@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>HTMNote</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/codemirror.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/theme/dracula.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Левая панель: Список заметок -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h2>Заметки</h2>
+                <button id="newNote" class="btn btn-primary">+ Новая</button>
+            </div>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Поиск заметок...">
+            </div>
+            <div class="notes-list" id="notesList">
+                <!-- Список заметок будет здесь -->
+            </div>
+        </div>
+
+        <!-- Правая панель: Редактор и просмотр -->
+        <div class="main-content">
+            <div class="editor-tabs">
+                <button class="tab active" data-tab="editor">Редактор</button>
+                <button class="tab" data-tab="preview">Просмотр</button>
+                <button class="tab" data-tab="split">Раздельно</button>
+            </div>
+            
+            <div class="editor-container">
+                <div class="code-editor" id="codeEditor"></div>
+                <div class="preview-pane" id="previewPane"></div>
+            </div>
+            
+            <div class="status-bar">
+                <span id="status">Готов</span>
+                <button id="saveBtn" class="btn btn-success">Сохранить</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/mode/xml/xml.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/mode/javascript/javascript.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/mode/css/css.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.2/mode/htmlmixed/htmlmixed.min.js"></script>
+    <script src="src/app.js"></script>
+</body>
+</html>

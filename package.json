@@ -1,0 +1,16 @@
+{
+  "name": "htmnote",
+  "version": "1.0.0",
+  "description": "Аналог Obsidian для HTML/CSS/JS заметок",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "devDependencies": {
+    "electron": "^39.2.7"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
